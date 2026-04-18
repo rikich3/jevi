@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+.eggs/
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+ENV/
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Inputs (videos pesados e IMU no se versionan)
+inputs/imu/
+inputs/vids/
+
+# Outputs generados en cada corrida
+outputs/*.json
+outputs/*.png
+outputs/*.csv
+
+# Cache del optical flow: SE INCLUYE (cache/ está trackeado)
+# Las líneas de abajo NUNCA se agregan
+
+# Logs y temporales
+*.log
+*.tmp
+*.bak

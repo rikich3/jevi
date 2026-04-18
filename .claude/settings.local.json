@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -c ' *)",
+      "Bash(python3 *)",
+      "Bash(bash *)",
+      "Bash(python *)",
+      "Bash(pip install *)",
+      "Bash(git check-ignore *)"
+    ]
+  }
+}
